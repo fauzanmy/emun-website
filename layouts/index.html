@@ -1,0 +1,25 @@
+{{- $home := .Site.Home -}}
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.LanguageCode }}">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>{{ $home.Title }} | Emun</title>
+	<meta name="description" content="{{ $home.Description }}">
+</head>
+<body>
+	<header>
+		<a href="{{ .Site.Home.RelPermalink }}">emun.</a>
+	</header>
+
+	<main>
+		<h1>{{ $home.Title }}</h1>
+		<p>{{ $home.Description }}</p>
+	</main>
+
+	<footer>
+		<p>Emun — A Self-Hosted Digital Repository Platform.</p>
+	</footer>
+</body>
+</html>

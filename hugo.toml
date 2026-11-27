@@ -1,0 +1,26 @@
+baseURL = "https://emun.web.id/"
+title = "Emun"
+defaultContentLanguage = "id"
+defaultContentLanguageInSubdir = true
+
+enableRobotsTXT = true
+
+[pagination]
+	pagerSize = 10
+
+[params]
+	description = "Emun — A Self-Hosted Digital Repository Platform."
+	author = "Emun"
+
+[languages]
+	[languages.id]
+		contentDir = "content/id"
+		locale = "id-ID"
+		label = "Bahasa Indonesia"
+		weight = 1
+
+	[languages.en]
+		contentDir = "content/en"
+		locale = "en-US"
+		label = "English"
+		weight = 2
